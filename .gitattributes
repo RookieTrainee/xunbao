@@ -1,0 +1,20 @@
+# 统一换行符：仓库内存 LF，避免 Windows/Mac 之间出现整文件 diff
+* text=auto eol=lf
+
+# Windows 脚本必须保持 CRLF，否则 cmd 下不能直接跑
+*.bat text eol=crlf
+*.cmd text eol=crlf
+
+# gradlew 是 shell 脚本，LF
+gradlew text eol=lf
+
+# 二进制文件
+*.jar binary
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.webp binary
+*.apk binary
+*.aab binary
+*.keystore binary
+*.jks binary

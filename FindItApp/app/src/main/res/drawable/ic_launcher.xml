@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- 底盘 -->
+    <path
+        android:fillColor="#F0EEE6"
+        android:pathData="M0,0h108v108h-108z" />
+
+    <!-- 外圈 -->
+    <path
+        android:strokeColor="#D97757"
+        android:strokeWidth="5"
+        android:fillColor="#00000000"
+        android:pathData="M18,54a36,36 0 1,1 72,0a36,36 0 1,1 -72,0z" />
+
+    <!-- 内圈刻度环 -->
+    <path
+        android:strokeColor="#D97757"
+        android:strokeAlpha="0.22"
+        android:strokeWidth="1.6"
+        android:fillColor="#00000000"
+        android:pathData="M25,54a29,29 0 1,1 58,0a29,29 0 1,1 -58,0z" />
+
+    <!-- 四个方位刻度 -->
+    <path
+        android:strokeColor="#D97757"
+        android:strokeWidth="3"
+        android:strokeLineCap="round"
+        android:pathData="M54,18 L54,25 M54,83 L54,90 M18,54 L25,54 M83,54 L90,54" />
+
+    <!-- 指针（上深下浅，斜 32 度） -->
+    <group
+        android:pivotX="54"
+        android:pivotY="54"
+        android:rotation="32">
+        <path
+            android:fillColor="#D97757"
+            android:pathData="M54,27 L63,54 L45,54 Z" />
+        <path
+            android:fillColor="#D97757"
+            android:fillAlpha="0.32"
+            android:pathData="M54,81 L45,54 L63,54 Z" />
+    </group>
+
+    <!-- 中心轴 -->
+    <path
+        android:fillColor="#D97757"
+        android:pathData="M54,49a5,5 0 1,1 0,10a5,5 0 1,1 0,-10z" />
+    <path
+        android:fillColor="#FAF9F5"
+        android:pathData="M54,51.5a2.5,2.5 0 1,1 0,5a2.5,2.5 0 1,1 0,-5z" />
+</vector>
